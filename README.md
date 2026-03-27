@@ -1,16 +1,73 @@
-# React + Vite
+# 🦜 TiquiciaTravel - Inteligencia Turística
+Proyecto Universitario - Herramientas de Modelado para la Ingeniería de Software
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+TiquiciaTravel es una **Aplicación Web Progresiva (PWA)** diseñada para revolucionar la planificación turística en Costa Rica. Mediante un motor de Inteligencia Artificial (simulado mediante algoritmos dinámicos), la plataforma genera itinerarios 100% personalizados y los enlaza con rutas de geolocalización reales.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Características Principales
 
-## React Compiler
+* **Progressive Web App (PWA):** Instalable en dispositivos móviles y de escritorio, con un `manifest.json` y Service Worker configurado.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* **Motor de IA Generativo (Algoritmo Dinámico):** Genera viajes únicos leyendo +5 parámetros de usuario (Días, Ritmo, Presupuesto, Grupo, Estilo). Nunca repite el mismo plan exacto.
 
-## Expanding the ESLint configuration
+* **Aislamiento de Datos (Data Isolation):** Emulación de Bases de Datos relacionales en `localStorage`. La información de los usuarios no se interseca.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* **Sistema CRUD Completo:** Los usuarios pueden crear, leer, actualizar (editar fechas y títulos) y eliminar reservas o viajes guardados.
+
+* **Geolocalización Dinámica:** Exporta el itinerario a un enlace interactivo de Google Maps que traza la ruta desde la ubicación actual (`Current+Location`).
+
+* **Wishlist (Favoritos) y Barra de Búsqueda:** Filtros en tiempo real para explorar el catálogo de destinos.
+
+* **Panel de Administración (RBAC):** Control de acceso basado en roles para el administrador del sistema (Acceso: `admin@tiquiciatravel.com`).
+
+* **Exportación de Documentos:** Generación automática de archivos `.txt` para descargar el itinerario de viaje.
+
+---
+
+## 🛠️ Tecnologías Utilizadas
+
+* **Frontend Framework:** React 18 (Vite)
+
+* **Estilos:** Tailwind CSS
+
+* **Enrutamiento:** React Router DOM
+
+* **Alertas UX:** SweetAlert2
+
+* **Persistencia:** LocalStorage API (Simulación de DB)
+
+* **Control de Versiones:** Git / GitHub
+
+---
+
+## ⚙️ Instalación y Uso (Desarrollo)
+
+Sigue estos pasos para correr el proyecto localmente en tu máquina:
+
+1.  **Clonar el repositorio:**
+    ```bash
+    git clone [URL_DEL_REPOSITORIO]
+    ```
+2.  **Instalar dependencias:**
+    ```bash
+    npm install
+    ```
+3.  **Correr el entorno de desarrollo:**
+    ```bash
+    npm run dev
+    ```
+4.  **Abrir en el navegador:**
+    Ve a la ruta `http://localhost:5173/`
+
+## 👥 Credenciales de Prueba
+
+Para probar las funcionalidades de persistencia de datos y roles, puedes usar:
+
+* **Usuario Turista:** (Crea una cuenta en el módulo "Registrarse")
+* **Usuario Administrador Supremo:**
+    * **Email:** `admin@tiquiciatravel.com`
+    * **Contraseña:** `admin123`
+
+---
+*Hecho con 💚 en Costa Rica para el curso de Herramientas de Modelado para la Ingeniería de Software.*

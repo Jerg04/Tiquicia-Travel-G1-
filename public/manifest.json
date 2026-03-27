@@ -1,0 +1,23 @@
+{
+  "short_name": "TiquiciaTravel",
+  "name": "TiquiciaTravel - Inteligencia Turística",
+  "description": "Aplicación web progresiva para la generación de itinerarios turísticos en Costa Rica mediante Inteligencia Artificial.",
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#10b981",
+  "background_color": "#f8fafc",
+  "icons": [
+    {
+      "src": "./logo.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
